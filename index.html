@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zefferly Meal Plan Form</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Personalize Your 7-Day Meal Plan</h1>
+  <form id="mealForm" action="https://hook.eu2.make.com/n0irmm14fnms3libknltyyp0vwrgdstg" method="POST">
+    <label for="age">Age</label>
+    <input type="number" id="age" name="age" required />
+
+    <label for="sex">Sex / Gender</label>
+    <select id="sex" name="sex" required>
+      <option value="">Select</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+    <label for="height">Height (cm)</label>
+    <input type="number" id="height" name="height" required />
+
+    <label for="weight">Current Weight (kg)</label>
+    <input type="number" id="weight" name="weight" required />
+
+    <label for="goal">Goal Weight (kg)</label>
+    <input type="number" id="goal" name="goal" />
+
+    <label for="diet">Diet Preference</label>
+    <select id="diet" name="diet" required>
+      <option value="">Select</option>
+      <option value="keto">Keto</option>
+      <option value="elimination">Elimination</option>
+    </select>
+
+    <label>Food Allergies or Exclusions</label>
+    <div class="allergy-grid">
+      <label for="eggs">Eggs</label><input type="checkbox" id="eggs" name="exclusions" value="eggs">
+      <label for="dairy">Dairy</label><input type="checkbox" id="dairy" name="exclusions" value="dairy">
+      <label for="gluten">Gluten</label><input type="checkbox" id="gluten" name="exclusions" value="gluten">
+      <label for="peanuts">Peanuts</label><input type="checkbox" id="peanuts" name="exclusions" value="peanuts">
+      <label for="tree_nuts">Tree Nuts</label><input type="checkbox" id="tree_nuts" name="exclusions" value="tree_nuts">
+      <label for="soy">Soy</label><input type="checkbox" id="soy" name="exclusions" value="soy">
+      <label for="shellfish">Shellfish</label><input type="checkbox" id="shellfish" name="exclusions" value="shellfish">
+      <label for="sesame">Sesame</label><input type="checkbox" id="sesame" name="exclusions" value="sesame">
+      <label for="mustard">Mustard</label><input type="checkbox" id="mustard" name="exclusions" value="mustard">
+      <label for="celery">Celery</label><input type="checkbox" id="celery" name="exclusions" value="celery">
+      <label for="fish">Fish</label><input type="checkbox" id="fish" name="exclusions" value="fish">
+      <label for="otherCheck">Other</label><input type="checkbox" id="otherCheck">
+    </div>
+    <div id="otherField" style="display:none; margin-top:10px;">
+      <textarea id="otherExclusions" name="otherExclusions" placeholder="Enter any other exclusions..."></textarea>
+    </div>
+
+    <div id="disclaimerSection" style="display: none; margin-top: 20px; background-color: #fffbe6; padding: 15px 20px; border: 1px solid #f0c36d; border-radius: 6px;">
+      <p style="font-weight: bold; font-size: 15px; line-height: 1.6; margin: 0;">
+        ⚠️ I acknowledge that it is my responsibility to review the ingredient list and any food labels to ensure that meals meet my personal dietary exclusions.
+        <input type="checkbox" id="disclaimerCheck" style="margin-left: 10px; transform: scale(1.2); vertical-align: middle; cursor: pointer;" />
+      </p>
+    </div>
+
+    <label for="meals" style="margin-top: 25px;">Meals Per Day</label>
+    <select id="meals" name="meals">
+      <option value="">Select</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+    </select>
+
+    <label for="activity">Activity Level</label>
+    <select id="activity" name="activity" required>
+      <option value="">Select</option>
+      <option value="sedentary">Sedentary (little or no exercise)</option>
+      <option value="light">Light (exercise 1–3 times/week)</option>
+      <option value="moderate">Moderate (exercise 4–5 times/week)</option>
+      <option value="active">Active (daily exercise or intense 3–4x/week)</option>
+      <option value="very_active">Very Active (intense 6–7 times/week)</option>
+      <option value="extra_active">Extra Active (intense daily or physical job)</option>
+    </select>
+
+    <button type="submit">Generate My Meal Plan</button>
+  </form>
+  <div id="recipeResults">
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+    .allergy-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 5px 10px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .allergy-grid label {
+      font-weight: normal;
+      text-align: left;
+      padding-right: 8px;
+      padding-left: 8px;
+      white-space: nowrap;
+    }
+    .allergy-grid input[type="checkbox"] {
+      margin: 0 auto;
+      display: block;
+      position: relative;
+      top: 8px;
+    }
+    #otherField textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 20px;
+      width: 100%;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #219150;
+    }
